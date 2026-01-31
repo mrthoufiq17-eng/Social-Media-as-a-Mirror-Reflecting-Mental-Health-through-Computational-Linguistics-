@@ -1,0 +1,28 @@
+Service Provider
+
+Login,
+Browse Datasets and Train & Test Data Sets, 
+View Trained and Tested Accuracy in Bar Chart, 
+View Trained and Tested Accuracy Results, 
+View Mental Health Detection Type, 
+View Mental Health Detection Type Ratio, 
+Download Predicted Data Sets, 
+View Mental Health Detection Type Ratio Results, 
+View All Remote Users.
+
+
+Remote User
+
+
+REGISTER AND LOGIN,
+Predict Mental Health Detection Type,
+VIEW YOUR PROFILE. 
+
+
+Members
+---------
+
+
+Posts
+DateTime
+Prediction
